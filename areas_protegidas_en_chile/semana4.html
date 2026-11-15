@@ -53,7 +53,7 @@
                     <div id="dropzone-participants" class="border-2 border-dashed border-slate-200 hover:border-brand-sbap/50 rounded-2xl p-6 text-center cursor-pointer bg-slate-50 hover:bg-emerald-50/20 transition-all group">
                         <input type="file" id="file-participants" accept=".csv" class="hidden">
                         <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="users" aria-hidden="true" class="lucide lucide-users w-10 h-10 mx-auto text-slate-400 group-hover:text-brand-sbap transition mb-2"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"></path><path d="M16 3.128a4 4 0 0 1 0 7.744"></path><path d="M22 21v-2a4 4 0 0 0-3-3.87"></path><circle cx="9" cy="7" r="4"></circle></svg>
-                        <p class="text-sm font-semibold text-slate-600 group-hover:text-slate-800 transition" id="label-participants"><span class="text-emerald-600 font-bold">✓ Éxito</span> (45 alumnos leídos)</p>
+                        <p class="text-sm font-semibold text-slate-600 group-hover:text-slate-800 transition" id="label-participants"><span class="text-emerald-600 font-bold">✓ Éxito</span> (56 alumnos leídos)</p>
                     </div>
                 </div>
 
@@ -65,7 +65,7 @@
                     <div id="dropzone-progress" class="border-2 border-dashed border-slate-200 hover:border-brand-sbap/50 rounded-2xl p-6 text-center cursor-pointer bg-slate-50 hover:bg-emerald-50/20 transition-all group">
                         <input type="file" id="file-progress" accept=".csv" class="hidden">
                         <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="activity" aria-hidden="true" class="lucide lucide-activity w-10 h-10 mx-auto text-slate-400 group-hover:text-brand-sbap transition mb-2"><path d="M22 12h-2.48a2 2 0 0 0-1.93 1.46l-2.35 8.36a.25.25 0 0 1-.48 0L9.24 2.18a.25.25 0 0 0-.48 0l-2.35 8.36A2 2 0 0 1 4.49 12H2"></path></svg>
-                        <p class="text-sm font-semibold text-slate-600 group-hover:text-slate-800 transition" id="label-progress"><span class="text-emerald-600 font-bold">✓ Éxito</span> (45 registros)</p>
+                        <p class="text-sm font-semibold text-slate-600 group-hover:text-slate-800 transition" id="label-progress"><span class="text-emerald-600 font-bold">✓ Éxito</span> (56 registros)</p>
                     </div>
                 </div>
 
@@ -264,12 +264,12 @@
 
     <script>/*DATA_EMBEDDED*/ const ALUMNOS_DATA = [
   {
-    "nombre": "Sergio Acevedo",
-    "email": "sergio.acevedoc@gmail.com",
-    "ultimo_acceso": "15 días 21 horas",
+    "nombre": "Javier Gutiérrez Fernandez",
+    "email": "javiergf.masp@gmail.com",
+    "ultimo_acceso": "2 horas 29 minutos",
     "inactivo_critico": false,
-    "avance_porcentaje": 83,
-    "tiene_certificado": true,
+    "avance_porcentaje": 60,
+    "tiene_certificado": false,
     "detalle_modulos": {
       "programa": {
         "nombre_moodle": "Programa del curso",
@@ -280,24 +280,84 @@
         "finalizado": true
       },
       "curso": {
-        "nombre_moodle": "Descargable Curso Áreas protegidas en Chile",
-        "finalizado": false
+        "nombre_moodle": "Curso: Áreas protegidas en Chile: Qué son y cómo se organizan",
+        "finalizado": true
       },
       "satisfaccion": {
         "nombre_moodle": "Encuesta de satisfacción",
-        "finalizado": true
+        "finalizado": false
       },
       "certificado": {
         "nombre_moodle": "Certificado",
-        "finalizado": true
+        "finalizado": false
       }
     }
   },
   {
-    "nombre": "Javiera Andrade",
-    "email": "javiera.andradebravo@gmail.com",
-    "ultimo_acceso": "23 días 3 horas",
-    "inactivo_critico": true,
+    "nombre": "Emerson John Muñoz Kramm",
+    "email": "e.munozkramm1989@gmail.com",
+    "ultimo_acceso": "18 horas 59 minutos",
+    "inactivo_critico": false,
+    "avance_porcentaje": 40,
+    "tiene_certificado": false,
+    "detalle_modulos": {
+      "programa": {
+        "nombre_moodle": "Programa del curso",
+        "finalizado": true
+      },
+      "inscripcion": {
+        "nombre_moodle": "Encuesta de Inscripción",
+        "finalizado": true
+      },
+      "curso": {
+        "nombre_moodle": "Curso: Áreas protegidas en Chile: Qué son y cómo se organizan",
+        "finalizado": false
+      },
+      "satisfaccion": {
+        "nombre_moodle": "Encuesta de satisfacción",
+        "finalizado": false
+      },
+      "certificado": {
+        "nombre_moodle": "Certificado",
+        "finalizado": false
+      }
+    }
+  },
+  {
+    "nombre": "Rosalyn Gabriela Chávez Velásquez",
+    "email": "rgabrielachavez27@gmail.com",
+    "ultimo_acceso": "1 día",
+    "inactivo_critico": false,
+    "avance_porcentaje": 40,
+    "tiene_certificado": false,
+    "detalle_modulos": {
+      "programa": {
+        "nombre_moodle": "Programa del curso",
+        "finalizado": true
+      },
+      "inscripcion": {
+        "nombre_moodle": "Encuesta de Inscripción",
+        "finalizado": true
+      },
+      "curso": {
+        "nombre_moodle": "Curso: Áreas protegidas en Chile: Qué son y cómo se organizan",
+        "finalizado": false
+      },
+      "satisfaccion": {
+        "nombre_moodle": "Encuesta de satisfacción",
+        "finalizado": false
+      },
+      "certificado": {
+        "nombre_moodle": "Certificado",
+        "finalizado": false
+      }
+    }
+  },
+  {
+    "nombre": "Freddy Valdebenito",
+    "email": "freddybascunanvaldebenito@gmail.com",
+    "ultimo_acceso": "1 día 23 horas",
+    "inactivo_critico": false,
     "avance_porcentaje": 0,
     "tiene_certificado": false,
     "detalle_modulos": {
@@ -310,7 +370,7 @@
         "finalizado": false
       },
       "curso": {
-        "nombre_moodle": "Descargable Curso Áreas protegidas en Chile",
+        "nombre_moodle": "Curso: Áreas protegidas en Chile: Qué son y cómo se organizan",
         "finalizado": false
       },
       "satisfaccion": {
@@ -324,11 +384,11 @@
     }
   },
   {
-    "nombre": "Sebastián Aranda",
-    "email": "arandacruzsa@gmail.com",
-    "ultimo_acceso": "19 días 16 horas",
-    "inactivo_critico": true,
-    "avance_porcentaje": 83,
+    "nombre": "Jorge Guic Zolezzi",
+    "email": "jorgeguiczolezzi@gmail.com",
+    "ultimo_acceso": "2 días 3 horas",
+    "inactivo_critico": false,
+    "avance_porcentaje": 100,
     "tiene_certificado": true,
     "detalle_modulos": {
       "programa": {
@@ -340,8 +400,8 @@
         "finalizado": true
       },
       "curso": {
-        "nombre_moodle": "Descargable Curso Áreas protegidas en Chile",
-        "finalizado": false
+        "nombre_moodle": "Curso: Áreas protegidas en Chile: Qué son y cómo se organizan",
+        "finalizado": true
       },
       "satisfaccion": {
         "nombre_moodle": "Encuesta de satisfacción",
@@ -354,10 +414,10 @@
     }
   },
   {
-    "nombre": "Florencia Asquet",
-    "email": "florencia.asquet@rewildingchile.org",
-    "ultimo_acceso": "18 días",
-    "inactivo_critico": true,
+    "nombre": "Luis Opazo Urrutia",
+    "email": "l.opazo.u@gmail.com",
+    "ultimo_acceso": "2 días 20 horas",
+    "inactivo_critico": false,
     "avance_porcentaje": 0,
     "tiene_certificado": false,
     "detalle_modulos": {
@@ -370,7 +430,7 @@
         "finalizado": false
       },
       "curso": {
-        "nombre_moodle": "Descargable Curso Áreas protegidas en Chile",
+        "nombre_moodle": "Curso: Áreas protegidas en Chile: Qué son y cómo se organizan",
         "finalizado": false
       },
       "satisfaccion": {
@@ -384,11 +444,911 @@
     }
   },
   {
-    "nombre": "Andrea Barría",
-    "email": "ancestral.creacionesdelsur@gmail.com",
+    "nombre": "Leonardo Mondaca Lara",
+    "email": "mondacalaraleonardo@gmail.com",
+    "ultimo_acceso": "3 días 16 horas",
+    "inactivo_critico": false,
+    "avance_porcentaje": 40,
+    "tiene_certificado": false,
+    "detalle_modulos": {
+      "programa": {
+        "nombre_moodle": "Programa del curso",
+        "finalizado": true
+      },
+      "inscripcion": {
+        "nombre_moodle": "Encuesta de Inscripción",
+        "finalizado": true
+      },
+      "curso": {
+        "nombre_moodle": "Curso: Áreas protegidas en Chile: Qué son y cómo se organizan",
+        "finalizado": false
+      },
+      "satisfaccion": {
+        "nombre_moodle": "Encuesta de satisfacción",
+        "finalizado": false
+      },
+      "certificado": {
+        "nombre_moodle": "Certificado",
+        "finalizado": false
+      }
+    }
+  },
+  {
+    "nombre": "Javiera Ramirez Oliva",
+    "email": "javierapazro@gmail.com",
+    "ultimo_acceso": "3 días 17 horas",
+    "inactivo_critico": false,
+    "avance_porcentaje": 40,
+    "tiene_certificado": false,
+    "detalle_modulos": {
+      "programa": {
+        "nombre_moodle": "Programa del curso",
+        "finalizado": true
+      },
+      "inscripcion": {
+        "nombre_moodle": "Encuesta de Inscripción",
+        "finalizado": true
+      },
+      "curso": {
+        "nombre_moodle": "Curso: Áreas protegidas en Chile: Qué son y cómo se organizan",
+        "finalizado": false
+      },
+      "satisfaccion": {
+        "nombre_moodle": "Encuesta de satisfacción",
+        "finalizado": false
+      },
+      "certificado": {
+        "nombre_moodle": "Certificado",
+        "finalizado": false
+      }
+    }
+  },
+  {
+    "nombre": "Francisca Joaquina Parada Coronado",
+    "email": "francisca.parada.c@gmail.com",
+    "ultimo_acceso": "4 días",
+    "inactivo_critico": false,
+    "avance_porcentaje": 0,
+    "tiene_certificado": false,
+    "detalle_modulos": {
+      "programa": {
+        "nombre_moodle": "Programa del curso",
+        "finalizado": false
+      },
+      "inscripcion": {
+        "nombre_moodle": "Encuesta de Inscripción",
+        "finalizado": false
+      },
+      "curso": {
+        "nombre_moodle": "Curso: Áreas protegidas en Chile: Qué son y cómo se organizan",
+        "finalizado": false
+      },
+      "satisfaccion": {
+        "nombre_moodle": "Encuesta de satisfacción",
+        "finalizado": false
+      },
+      "certificado": {
+        "nombre_moodle": "Certificado",
+        "finalizado": false
+      }
+    }
+  },
+  {
+    "nombre": "Sofia Morales",
+    "email": "sofiamorales@gmail.com",
+    "ultimo_acceso": "4 días 1 hora",
+    "inactivo_critico": false,
+    "avance_porcentaje": 0,
+    "tiene_certificado": false,
+    "detalle_modulos": {
+      "programa": {
+        "nombre_moodle": "Programa del curso",
+        "finalizado": false
+      },
+      "inscripcion": {
+        "nombre_moodle": "Encuesta de Inscripción",
+        "finalizado": false
+      },
+      "curso": {
+        "nombre_moodle": "Curso: Áreas protegidas en Chile: Qué son y cómo se organizan",
+        "finalizado": false
+      },
+      "satisfaccion": {
+        "nombre_moodle": "Encuesta de satisfacción",
+        "finalizado": false
+      },
+      "certificado": {
+        "nombre_moodle": "Certificado",
+        "finalizado": false
+      }
+    }
+  },
+  {
+    "nombre": "Vicente Parra Donoso",
+    "email": "vicente.parra.vet@gmail.com",
+    "ultimo_acceso": "4 días 2 horas",
+    "inactivo_critico": false,
+    "avance_porcentaje": 100,
+    "tiene_certificado": true,
+    "detalle_modulos": {
+      "programa": {
+        "nombre_moodle": "Programa del curso",
+        "finalizado": true
+      },
+      "inscripcion": {
+        "nombre_moodle": "Encuesta de Inscripción",
+        "finalizado": true
+      },
+      "curso": {
+        "nombre_moodle": "Curso: Áreas protegidas en Chile: Qué son y cómo se organizan",
+        "finalizado": true
+      },
+      "satisfaccion": {
+        "nombre_moodle": "Encuesta de satisfacción",
+        "finalizado": true
+      },
+      "certificado": {
+        "nombre_moodle": "Certificado",
+        "finalizado": true
+      }
+    }
+  },
+  {
+    "nombre": "Andrea Pardo",
+    "email": "apardovaz@gmail.com",
+    "ultimo_acceso": "4 días 3 horas",
+    "inactivo_critico": false,
+    "avance_porcentaje": 0,
+    "tiene_certificado": false,
+    "detalle_modulos": {
+      "programa": {
+        "nombre_moodle": "Programa del curso",
+        "finalizado": false
+      },
+      "inscripcion": {
+        "nombre_moodle": "Encuesta de Inscripción",
+        "finalizado": false
+      },
+      "curso": {
+        "nombre_moodle": "Curso: Áreas protegidas en Chile: Qué son y cómo se organizan",
+        "finalizado": false
+      },
+      "satisfaccion": {
+        "nombre_moodle": "Encuesta de satisfacción",
+        "finalizado": false
+      },
+      "certificado": {
+        "nombre_moodle": "Certificado",
+        "finalizado": false
+      }
+    }
+  },
+  {
+    "nombre": "Daniela Marín Núñez",
+    "email": "danielamarin187051@gmail.com",
+    "ultimo_acceso": "4 días 12 horas",
+    "inactivo_critico": false,
+    "avance_porcentaje": 0,
+    "tiene_certificado": false,
+    "detalle_modulos": {
+      "programa": {
+        "nombre_moodle": "Programa del curso",
+        "finalizado": false
+      },
+      "inscripcion": {
+        "nombre_moodle": "Encuesta de Inscripción",
+        "finalizado": false
+      },
+      "curso": {
+        "nombre_moodle": "Curso: Áreas protegidas en Chile: Qué son y cómo se organizan",
+        "finalizado": false
+      },
+      "satisfaccion": {
+        "nombre_moodle": "Encuesta de satisfacción",
+        "finalizado": false
+      },
+      "certificado": {
+        "nombre_moodle": "Certificado",
+        "finalizado": false
+      }
+    }
+  },
+  {
+    "nombre": "Franco Ferreira",
+    "email": "franco.ferreira.figueroa@gmail.com",
+    "ultimo_acceso": "4 días 15 horas",
+    "inactivo_critico": false,
+    "avance_porcentaje": 0,
+    "tiene_certificado": false,
+    "detalle_modulos": {
+      "programa": {
+        "nombre_moodle": "Programa del curso",
+        "finalizado": false
+      },
+      "inscripcion": {
+        "nombre_moodle": "Encuesta de Inscripción",
+        "finalizado": false
+      },
+      "curso": {
+        "nombre_moodle": "Curso: Áreas protegidas en Chile: Qué son y cómo se organizan",
+        "finalizado": false
+      },
+      "satisfaccion": {
+        "nombre_moodle": "Encuesta de satisfacción",
+        "finalizado": false
+      },
+      "certificado": {
+        "nombre_moodle": "Certificado",
+        "finalizado": false
+      }
+    }
+  },
+  {
+    "nombre": "Juan Pablo Bravo",
+    "email": "bravo.juanpablo@gmail.com",
+    "ultimo_acceso": "4 días 16 horas",
+    "inactivo_critico": false,
+    "avance_porcentaje": 100,
+    "tiene_certificado": true,
+    "detalle_modulos": {
+      "programa": {
+        "nombre_moodle": "Programa del curso",
+        "finalizado": true
+      },
+      "inscripcion": {
+        "nombre_moodle": "Encuesta de Inscripción",
+        "finalizado": true
+      },
+      "curso": {
+        "nombre_moodle": "Curso: Áreas protegidas en Chile: Qué son y cómo se organizan",
+        "finalizado": true
+      },
+      "satisfaccion": {
+        "nombre_moodle": "Encuesta de satisfacción",
+        "finalizado": true
+      },
+      "certificado": {
+        "nombre_moodle": "Certificado",
+        "finalizado": true
+      }
+    }
+  },
+  {
+    "nombre": "Marcela Riffo Baeza",
+    "email": "marcelariffo.abogada@gmail.com",
+    "ultimo_acceso": "4 días 17 horas",
+    "inactivo_critico": false,
+    "avance_porcentaje": 40,
+    "tiene_certificado": false,
+    "detalle_modulos": {
+      "programa": {
+        "nombre_moodle": "Programa del curso",
+        "finalizado": true
+      },
+      "inscripcion": {
+        "nombre_moodle": "Encuesta de Inscripción",
+        "finalizado": true
+      },
+      "curso": {
+        "nombre_moodle": "Curso: Áreas protegidas en Chile: Qué son y cómo se organizan",
+        "finalizado": false
+      },
+      "satisfaccion": {
+        "nombre_moodle": "Encuesta de satisfacción",
+        "finalizado": false
+      },
+      "certificado": {
+        "nombre_moodle": "Certificado",
+        "finalizado": false
+      }
+    }
+  },
+  {
+    "nombre": "Lorenz Carrasco",
+    "email": "lorenz.carrascoace@gmail.com",
+    "ultimo_acceso": "4 días 20 horas",
+    "inactivo_critico": false,
+    "avance_porcentaje": 0,
+    "tiene_certificado": false,
+    "detalle_modulos": {
+      "programa": {
+        "nombre_moodle": "Programa del curso",
+        "finalizado": false
+      },
+      "inscripcion": {
+        "nombre_moodle": "Encuesta de Inscripción",
+        "finalizado": false
+      },
+      "curso": {
+        "nombre_moodle": "Curso: Áreas protegidas en Chile: Qué son y cómo se organizan",
+        "finalizado": false
+      },
+      "satisfaccion": {
+        "nombre_moodle": "Encuesta de satisfacción",
+        "finalizado": false
+      },
+      "certificado": {
+        "nombre_moodle": "Certificado",
+        "finalizado": false
+      }
+    }
+  },
+  {
+    "nombre": "Manuel Flores fuentealba",
+    "email": "manuel.flores.fuentealba@gmail.com",
+    "ultimo_acceso": "4 días 21 horas",
+    "inactivo_critico": false,
+    "avance_porcentaje": 100,
+    "tiene_certificado": true,
+    "detalle_modulos": {
+      "programa": {
+        "nombre_moodle": "Programa del curso",
+        "finalizado": true
+      },
+      "inscripcion": {
+        "nombre_moodle": "Encuesta de Inscripción",
+        "finalizado": true
+      },
+      "curso": {
+        "nombre_moodle": "Curso: Áreas protegidas en Chile: Qué son y cómo se organizan",
+        "finalizado": true
+      },
+      "satisfaccion": {
+        "nombre_moodle": "Encuesta de satisfacción",
+        "finalizado": true
+      },
+      "certificado": {
+        "nombre_moodle": "Certificado",
+        "finalizado": true
+      }
+    }
+  },
+  {
+    "nombre": "Victoria Escribano",
+    "email": "vescribanop@gmail.com",
+    "ultimo_acceso": "5 días",
+    "inactivo_critico": false,
+    "avance_porcentaje": 0,
+    "tiene_certificado": false,
+    "detalle_modulos": {
+      "programa": {
+        "nombre_moodle": "Programa del curso",
+        "finalizado": false
+      },
+      "inscripcion": {
+        "nombre_moodle": "Encuesta de Inscripción",
+        "finalizado": false
+      },
+      "curso": {
+        "nombre_moodle": "Curso: Áreas protegidas en Chile: Qué son y cómo se organizan",
+        "finalizado": false
+      },
+      "satisfaccion": {
+        "nombre_moodle": "Encuesta de satisfacción",
+        "finalizado": false
+      },
+      "certificado": {
+        "nombre_moodle": "Certificado",
+        "finalizado": false
+      }
+    }
+  },
+  {
+    "nombre": "jael Dote Bascuñan",
+    "email": "jaeldote.bascunan@gmail.com",
+    "ultimo_acceso": "5 días 2 horas",
+    "inactivo_critico": false,
+    "avance_porcentaje": 0,
+    "tiene_certificado": false,
+    "detalle_modulos": {
+      "programa": {
+        "nombre_moodle": "Programa del curso",
+        "finalizado": false
+      },
+      "inscripcion": {
+        "nombre_moodle": "Encuesta de Inscripción",
+        "finalizado": false
+      },
+      "curso": {
+        "nombre_moodle": "Curso: Áreas protegidas en Chile: Qué son y cómo se organizan",
+        "finalizado": false
+      },
+      "satisfaccion": {
+        "nombre_moodle": "Encuesta de satisfacción",
+        "finalizado": false
+      },
+      "certificado": {
+        "nombre_moodle": "Certificado",
+        "finalizado": false
+      }
+    }
+  },
+  {
+    "nombre": "Viviana Maturana Nanjari",
+    "email": "maturanananjari@gmail.com",
+    "ultimo_acceso": "5 días 3 horas",
+    "inactivo_critico": false,
+    "avance_porcentaje": 0,
+    "tiene_certificado": false,
+    "detalle_modulos": {
+      "programa": {
+        "nombre_moodle": "Programa del curso",
+        "finalizado": false
+      },
+      "inscripcion": {
+        "nombre_moodle": "Encuesta de Inscripción",
+        "finalizado": false
+      },
+      "curso": {
+        "nombre_moodle": "Curso: Áreas protegidas en Chile: Qué son y cómo se organizan",
+        "finalizado": false
+      },
+      "satisfaccion": {
+        "nombre_moodle": "Encuesta de satisfacción",
+        "finalizado": false
+      },
+      "certificado": {
+        "nombre_moodle": "Certificado",
+        "finalizado": false
+      }
+    }
+  },
+  {
+    "nombre": "Claudia Mardones Aguilera",
+    "email": "claumardones1995@gmail.com",
+    "ultimo_acceso": "5 días 3 horas",
+    "inactivo_critico": false,
+    "avance_porcentaje": 0,
+    "tiene_certificado": false,
+    "detalle_modulos": {
+      "programa": {
+        "nombre_moodle": "Programa del curso",
+        "finalizado": false
+      },
+      "inscripcion": {
+        "nombre_moodle": "Encuesta de Inscripción",
+        "finalizado": false
+      },
+      "curso": {
+        "nombre_moodle": "Curso: Áreas protegidas en Chile: Qué son y cómo se organizan",
+        "finalizado": false
+      },
+      "satisfaccion": {
+        "nombre_moodle": "Encuesta de satisfacción",
+        "finalizado": false
+      },
+      "certificado": {
+        "nombre_moodle": "Certificado",
+        "finalizado": false
+      }
+    }
+  },
+  {
+    "nombre": "Valeria Ormeño Cerda",
+    "email": "vale.ormeno.c@gmail.com",
+    "ultimo_acceso": "5 días 5 horas",
+    "inactivo_critico": false,
+    "avance_porcentaje": 0,
+    "tiene_certificado": false,
+    "detalle_modulos": {
+      "programa": {
+        "nombre_moodle": "Programa del curso",
+        "finalizado": false
+      },
+      "inscripcion": {
+        "nombre_moodle": "Encuesta de Inscripción",
+        "finalizado": false
+      },
+      "curso": {
+        "nombre_moodle": "Curso: Áreas protegidas en Chile: Qué son y cómo se organizan",
+        "finalizado": false
+      },
+      "satisfaccion": {
+        "nombre_moodle": "Encuesta de satisfacción",
+        "finalizado": false
+      },
+      "certificado": {
+        "nombre_moodle": "Certificado",
+        "finalizado": false
+      }
+    }
+  },
+  {
+    "nombre": "Marcelo Medina Jury",
+    "email": "marcelo.medina.jury@gmail.com",
+    "ultimo_acceso": "5 días 5 horas",
+    "inactivo_critico": false,
+    "avance_porcentaje": 0,
+    "tiene_certificado": false,
+    "detalle_modulos": {
+      "programa": {
+        "nombre_moodle": "Programa del curso",
+        "finalizado": false
+      },
+      "inscripcion": {
+        "nombre_moodle": "Encuesta de Inscripción",
+        "finalizado": false
+      },
+      "curso": {
+        "nombre_moodle": "Curso: Áreas protegidas en Chile: Qué son y cómo se organizan",
+        "finalizado": false
+      },
+      "satisfaccion": {
+        "nombre_moodle": "Encuesta de satisfacción",
+        "finalizado": false
+      },
+      "certificado": {
+        "nombre_moodle": "Certificado",
+        "finalizado": false
+      }
+    }
+  },
+  {
+    "nombre": "Paulina Fernanda Yáñez Mendoza",
+    "email": "paulina.yanezmendoza@gmail.com",
+    "ultimo_acceso": "5 días 6 horas",
+    "inactivo_critico": false,
+    "avance_porcentaje": 0,
+    "tiene_certificado": false,
+    "detalle_modulos": {
+      "programa": {
+        "nombre_moodle": "Programa del curso",
+        "finalizado": false
+      },
+      "inscripcion": {
+        "nombre_moodle": "Encuesta de Inscripción",
+        "finalizado": false
+      },
+      "curso": {
+        "nombre_moodle": "Curso: Áreas protegidas en Chile: Qué son y cómo se organizan",
+        "finalizado": false
+      },
+      "satisfaccion": {
+        "nombre_moodle": "Encuesta de satisfacción",
+        "finalizado": false
+      },
+      "certificado": {
+        "nombre_moodle": "Certificado",
+        "finalizado": false
+      }
+    }
+  },
+  {
+    "nombre": "Ana Maria Rojas Olmedo",
+    "email": "anamrojaso@gmail.com",
+    "ultimo_acceso": "5 días 10 horas",
+    "inactivo_critico": false,
+    "avance_porcentaje": 0,
+    "tiene_certificado": false,
+    "detalle_modulos": {
+      "programa": {
+        "nombre_moodle": "Programa del curso",
+        "finalizado": false
+      },
+      "inscripcion": {
+        "nombre_moodle": "Encuesta de Inscripción",
+        "finalizado": false
+      },
+      "curso": {
+        "nombre_moodle": "Curso: Áreas protegidas en Chile: Qué son y cómo se organizan",
+        "finalizado": false
+      },
+      "satisfaccion": {
+        "nombre_moodle": "Encuesta de satisfacción",
+        "finalizado": false
+      },
+      "certificado": {
+        "nombre_moodle": "Certificado",
+        "finalizado": false
+      }
+    }
+  },
+  {
+    "nombre": "Valentina Rodriguez",
+    "email": "valepazrodriguez@gmail.com",
+    "ultimo_acceso": "5 días 13 horas",
+    "inactivo_critico": false,
+    "avance_porcentaje": 0,
+    "tiene_certificado": false,
+    "detalle_modulos": {
+      "programa": {
+        "nombre_moodle": "Programa del curso",
+        "finalizado": false
+      },
+      "inscripcion": {
+        "nombre_moodle": "Encuesta de Inscripción",
+        "finalizado": false
+      },
+      "curso": {
+        "nombre_moodle": "Curso: Áreas protegidas en Chile: Qué son y cómo se organizan",
+        "finalizado": false
+      },
+      "satisfaccion": {
+        "nombre_moodle": "Encuesta de satisfacción",
+        "finalizado": false
+      },
+      "certificado": {
+        "nombre_moodle": "Certificado",
+        "finalizado": false
+      }
+    }
+  },
+  {
+    "nombre": "Bárbara Toloza Toledo",
+    "email": "barbara.toloza@conaf.cl",
+    "ultimo_acceso": "5 días 15 horas",
+    "inactivo_critico": false,
+    "avance_porcentaje": 0,
+    "tiene_certificado": false,
+    "detalle_modulos": {
+      "programa": {
+        "nombre_moodle": "Programa del curso",
+        "finalizado": false
+      },
+      "inscripcion": {
+        "nombre_moodle": "Encuesta de Inscripción",
+        "finalizado": false
+      },
+      "curso": {
+        "nombre_moodle": "Curso: Áreas protegidas en Chile: Qué son y cómo se organizan",
+        "finalizado": false
+      },
+      "satisfaccion": {
+        "nombre_moodle": "Encuesta de satisfacción",
+        "finalizado": false
+      },
+      "certificado": {
+        "nombre_moodle": "Certificado",
+        "finalizado": false
+      }
+    }
+  },
+  {
+    "nombre": "Rocio Araya",
+    "email": "ro.arayalopez@gmail.com",
+    "ultimo_acceso": "5 días 15 horas",
+    "inactivo_critico": false,
+    "avance_porcentaje": 0,
+    "tiene_certificado": false,
+    "detalle_modulos": {
+      "programa": {
+        "nombre_moodle": "Programa del curso",
+        "finalizado": false
+      },
+      "inscripcion": {
+        "nombre_moodle": "Encuesta de Inscripción",
+        "finalizado": false
+      },
+      "curso": {
+        "nombre_moodle": "Curso: Áreas protegidas en Chile: Qué son y cómo se organizan",
+        "finalizado": false
+      },
+      "satisfaccion": {
+        "nombre_moodle": "Encuesta de satisfacción",
+        "finalizado": false
+      },
+      "certificado": {
+        "nombre_moodle": "Certificado",
+        "finalizado": false
+      }
+    }
+  },
+  {
+    "nombre": "Jose Bravo Mora",
+    "email": "j.cbravomora@gmail.com",
+    "ultimo_acceso": "5 días 17 horas",
+    "inactivo_critico": false,
+    "avance_porcentaje": 0,
+    "tiene_certificado": false,
+    "detalle_modulos": {
+      "programa": {
+        "nombre_moodle": "Programa del curso",
+        "finalizado": false
+      },
+      "inscripcion": {
+        "nombre_moodle": "Encuesta de Inscripción",
+        "finalizado": false
+      },
+      "curso": {
+        "nombre_moodle": "Curso: Áreas protegidas en Chile: Qué son y cómo se organizan",
+        "finalizado": false
+      },
+      "satisfaccion": {
+        "nombre_moodle": "Encuesta de satisfacción",
+        "finalizado": false
+      },
+      "certificado": {
+        "nombre_moodle": "Certificado",
+        "finalizado": false
+      }
+    }
+  },
+  {
+    "nombre": "Victor Aguilar Zamora",
+    "email": "aguilarzvictor@gmail.com",
+    "ultimo_acceso": "5 días 18 horas",
+    "inactivo_critico": false,
+    "avance_porcentaje": 0,
+    "tiene_certificado": false,
+    "detalle_modulos": {
+      "programa": {
+        "nombre_moodle": "Programa del curso",
+        "finalizado": false
+      },
+      "inscripcion": {
+        "nombre_moodle": "Encuesta de Inscripción",
+        "finalizado": false
+      },
+      "curso": {
+        "nombre_moodle": "Curso: Áreas protegidas en Chile: Qué son y cómo se organizan",
+        "finalizado": false
+      },
+      "satisfaccion": {
+        "nombre_moodle": "Encuesta de satisfacción",
+        "finalizado": false
+      },
+      "certificado": {
+        "nombre_moodle": "Certificado",
+        "finalizado": false
+      }
+    }
+  },
+  {
+    "nombre": "Florencia Winter",
+    "email": "flo.winter@gmail.com",
+    "ultimo_acceso": "6 días",
+    "inactivo_critico": false,
+    "avance_porcentaje": 100,
+    "tiene_certificado": true,
+    "detalle_modulos": {
+      "programa": {
+        "nombre_moodle": "Programa del curso",
+        "finalizado": true
+      },
+      "inscripcion": {
+        "nombre_moodle": "Encuesta de Inscripción",
+        "finalizado": true
+      },
+      "curso": {
+        "nombre_moodle": "Curso: Áreas protegidas en Chile: Qué son y cómo se organizan",
+        "finalizado": true
+      },
+      "satisfaccion": {
+        "nombre_moodle": "Encuesta de satisfacción",
+        "finalizado": true
+      },
+      "certificado": {
+        "nombre_moodle": "Certificado",
+        "finalizado": true
+      }
+    }
+  },
+  {
+    "nombre": "Alfonso Robledo",
+    "email": "alfonso.robledo.v@gmail.com",
+    "ultimo_acceso": "6 días 1 hora",
+    "inactivo_critico": false,
+    "avance_porcentaje": 100,
+    "tiene_certificado": true,
+    "detalle_modulos": {
+      "programa": {
+        "nombre_moodle": "Programa del curso",
+        "finalizado": true
+      },
+      "inscripcion": {
+        "nombre_moodle": "Encuesta de Inscripción",
+        "finalizado": true
+      },
+      "curso": {
+        "nombre_moodle": "Curso: Áreas protegidas en Chile: Qué son y cómo se organizan",
+        "finalizado": true
+      },
+      "satisfaccion": {
+        "nombre_moodle": "Encuesta de satisfacción",
+        "finalizado": true
+      },
+      "certificado": {
+        "nombre_moodle": "Certificado",
+        "finalizado": true
+      }
+    }
+  },
+  {
+    "nombre": "Catalina Villacen Sandoval",
+    "email": "catalinavillacen@gmail.com",
     "ultimo_acceso": "6 días 2 horas",
     "inactivo_critico": false,
-    "avance_porcentaje": 83,
+    "avance_porcentaje": 0,
+    "tiene_certificado": false,
+    "detalle_modulos": {
+      "programa": {
+        "nombre_moodle": "Programa del curso",
+        "finalizado": false
+      },
+      "inscripcion": {
+        "nombre_moodle": "Encuesta de Inscripción",
+        "finalizado": false
+      },
+      "curso": {
+        "nombre_moodle": "Curso: Áreas protegidas en Chile: Qué son y cómo se organizan",
+        "finalizado": false
+      },
+      "satisfaccion": {
+        "nombre_moodle": "Encuesta de satisfacción",
+        "finalizado": false
+      },
+      "certificado": {
+        "nombre_moodle": "Certificado",
+        "finalizado": false
+      }
+    }
+  },
+  {
+    "nombre": "Marcela Huenumilla",
+    "email": "marcelahuenumilla@gmail.com",
+    "ultimo_acceso": "6 días 3 horas",
+    "inactivo_critico": false,
+    "avance_porcentaje": 0,
+    "tiene_certificado": false,
+    "detalle_modulos": {
+      "programa": {
+        "nombre_moodle": "Programa del curso",
+        "finalizado": false
+      },
+      "inscripcion": {
+        "nombre_moodle": "Encuesta de Inscripción",
+        "finalizado": false
+      },
+      "curso": {
+        "nombre_moodle": "Curso: Áreas protegidas en Chile: Qué son y cómo se organizan",
+        "finalizado": false
+      },
+      "satisfaccion": {
+        "nombre_moodle": "Encuesta de satisfacción",
+        "finalizado": false
+      },
+      "certificado": {
+        "nombre_moodle": "Certificado",
+        "finalizado": false
+      }
+    }
+  },
+  {
+    "nombre": "Javiera Miranda",
+    "email": "jdmirand2@gmail.com",
+    "ultimo_acceso": "6 días 15 horas",
+    "inactivo_critico": false,
+    "avance_porcentaje": 0,
+    "tiene_certificado": false,
+    "detalle_modulos": {
+      "programa": {
+        "nombre_moodle": "Programa del curso",
+        "finalizado": false
+      },
+      "inscripcion": {
+        "nombre_moodle": "Encuesta de Inscripción",
+        "finalizado": false
+      },
+      "curso": {
+        "nombre_moodle": "Curso: Áreas protegidas en Chile: Qué son y cómo se organizan",
+        "finalizado": false
+      },
+      "satisfaccion": {
+        "nombre_moodle": "Encuesta de satisfacción",
+        "finalizado": false
+      },
+      "certificado": {
+        "nombre_moodle": "Certificado",
+        "finalizado": false
+      }
+    }
+  },
+  {
+    "nombre": "Alexis Palma Escobar",
+    "email": "palma.escobar.alexis@gmail.com",
+    "ultimo_acceso": "6 días 22 horas",
+    "inactivo_critico": false,
+    "avance_porcentaje": 100,
     "tiene_certificado": true,
     "detalle_modulos": {
       "programa": {
@@ -400,8 +1360,8 @@
         "finalizado": true
       },
       "curso": {
-        "nombre_moodle": "Descargable Curso Áreas protegidas en Chile",
-        "finalizado": false
+        "nombre_moodle": "Curso: Áreas protegidas en Chile: Qué son y cómo se organizan",
+        "finalizado": true
       },
       "satisfaccion": {
         "nombre_moodle": "Encuesta de satisfacción",
@@ -414,10 +1374,40 @@
     }
   },
   {
-    "nombre": "Sebastian Brunet",
-    "email": "sbrunetm@gmail.com",
-    "ultimo_acceso": "18 días 2 horas",
-    "inactivo_critico": true,
+    "nombre": "Pabla Sanchez",
+    "email": "pabla.sanchez@uchile.cl",
+    "ultimo_acceso": "8 días 1 hora",
+    "inactivo_critico": false,
+    "avance_porcentaje": 20,
+    "tiene_certificado": false,
+    "detalle_modulos": {
+      "programa": {
+        "nombre_moodle": "Programa del curso",
+        "finalizado": true
+      },
+      "inscripcion": {
+        "nombre_moodle": "Encuesta de Inscripción",
+        "finalizado": false
+      },
+      "curso": {
+        "nombre_moodle": "Curso: Áreas protegidas en Chile: Qué son y cómo se organizan",
+        "finalizado": false
+      },
+      "satisfaccion": {
+        "nombre_moodle": "Encuesta de satisfacción",
+        "finalizado": false
+      },
+      "certificado": {
+        "nombre_moodle": "Certificado",
+        "finalizado": false
+      }
+    }
+  },
+  {
+    "nombre": "Emmanuel Esteban Leal Marimán",
+    "email": "emmanuelleal011@gmail.com",
+    "ultimo_acceso": "8 días 14 horas",
+    "inactivo_critico": false,
     "avance_porcentaje": 0,
     "tiene_certificado": false,
     "detalle_modulos": {
@@ -430,7 +1420,7 @@
         "finalizado": false
       },
       "curso": {
-        "nombre_moodle": "Descargable Curso Áreas protegidas en Chile",
+        "nombre_moodle": "Curso: Áreas protegidas en Chile: Qué son y cómo se organizan",
         "finalizado": false
       },
       "satisfaccion": {
@@ -444,10 +1434,40 @@
     }
   },
   {
-    "nombre": "Amanda Cabrera Vergara",
-    "email": "ama128.ac@gmail.com",
-    "ultimo_acceso": "26 días 2 horas",
-    "inactivo_critico": true,
+    "nombre": "Andrea Suarez",
+    "email": "andreasuarez54@gmail.com",
+    "ultimo_acceso": "9 días",
+    "inactivo_critico": false,
+    "avance_porcentaje": 40,
+    "tiene_certificado": false,
+    "detalle_modulos": {
+      "programa": {
+        "nombre_moodle": "Programa del curso",
+        "finalizado": true
+      },
+      "inscripcion": {
+        "nombre_moodle": "Encuesta de Inscripción",
+        "finalizado": true
+      },
+      "curso": {
+        "nombre_moodle": "Curso: Áreas protegidas en Chile: Qué son y cómo se organizan",
+        "finalizado": false
+      },
+      "satisfaccion": {
+        "nombre_moodle": "Encuesta de satisfacción",
+        "finalizado": false
+      },
+      "certificado": {
+        "nombre_moodle": "Certificado",
+        "finalizado": false
+      }
+    }
+  },
+  {
+    "nombre": "Alejandra Escobar",
+    "email": "ale.escobar.p@gmail.com",
+    "ultimo_acceso": "9 días 4 horas",
+    "inactivo_critico": false,
     "avance_porcentaje": 0,
     "tiene_certificado": false,
     "detalle_modulos": {
@@ -460,7 +1480,7 @@
         "finalizado": false
       },
       "curso": {
-        "nombre_moodle": "Descargable Curso Áreas protegidas en Chile",
+        "nombre_moodle": "Curso: Áreas protegidas en Chile: Qué son y cómo se organizan",
         "finalizado": false
       },
       "satisfaccion": {
@@ -474,10 +1494,10 @@
     }
   },
   {
-    "nombre": "Amanda Cerda",
-    "email": "amanda.working132@gmail.com",
-    "ultimo_acceso": "26 días 12 horas",
-    "inactivo_critico": true,
+    "nombre": "Veruska Ibacache",
+    "email": "veru.ibacache@gmail.com",
+    "ultimo_acceso": "9 días 12 horas",
+    "inactivo_critico": false,
     "avance_porcentaje": 0,
     "tiene_certificado": false,
     "detalle_modulos": {
@@ -490,7 +1510,7 @@
         "finalizado": false
       },
       "curso": {
-        "nombre_moodle": "Descargable Curso Áreas protegidas en Chile",
+        "nombre_moodle": "Curso: Áreas protegidas en Chile: Qué son y cómo se organizan",
         "finalizado": false
       },
       "satisfaccion": {
@@ -504,220 +1524,10 @@
     }
   },
   {
-    "nombre": "Albert Chirinos",
-    "email": "chirinosgonzalezalberto@gmail.com",
-    "ultimo_acceso": "16 días 19 horas",
-    "inactivo_critico": true,
-    "avance_porcentaje": 33,
-    "tiene_certificado": false,
-    "detalle_modulos": {
-      "programa": {
-        "nombre_moodle": "Programa del curso",
-        "finalizado": true
-      },
-      "inscripcion": {
-        "nombre_moodle": "Encuesta de Inscripción",
-        "finalizado": true
-      },
-      "curso": {
-        "nombre_moodle": "Descargable Curso Áreas protegidas en Chile",
-        "finalizado": false
-      },
-      "satisfaccion": {
-        "nombre_moodle": "Encuesta de satisfacción",
-        "finalizado": false
-      },
-      "certificado": {
-        "nombre_moodle": "Certificado",
-        "finalizado": false
-      }
-    }
-  },
-  {
-    "nombre": "Joseline Cortes torrejón",
-    "email": "josiecortes.t@gmail.com",
-    "ultimo_acceso": "21 días 14 horas",
-    "inactivo_critico": true,
-    "avance_porcentaje": 0,
-    "tiene_certificado": false,
-    "detalle_modulos": {
-      "programa": {
-        "nombre_moodle": "Programa del curso",
-        "finalizado": false
-      },
-      "inscripcion": {
-        "nombre_moodle": "Encuesta de Inscripción",
-        "finalizado": false
-      },
-      "curso": {
-        "nombre_moodle": "Descargable Curso Áreas protegidas en Chile",
-        "finalizado": false
-      },
-      "satisfaccion": {
-        "nombre_moodle": "Encuesta de satisfacción",
-        "finalizado": false
-      },
-      "certificado": {
-        "nombre_moodle": "Certificado",
-        "finalizado": false
-      }
-    }
-  },
-  {
-    "nombre": "valentina godoy abarca",
-    "email": "valeg19oct@gmail.com",
-    "ultimo_acceso": "25 días 22 horas",
-    "inactivo_critico": true,
-    "avance_porcentaje": 0,
-    "tiene_certificado": false,
-    "detalle_modulos": {
-      "programa": {
-        "nombre_moodle": "Programa del curso",
-        "finalizado": false
-      },
-      "inscripcion": {
-        "nombre_moodle": "Encuesta de Inscripción",
-        "finalizado": false
-      },
-      "curso": {
-        "nombre_moodle": "Descargable Curso Áreas protegidas en Chile",
-        "finalizado": false
-      },
-      "satisfaccion": {
-        "nombre_moodle": "Encuesta de satisfacción",
-        "finalizado": false
-      },
-      "certificado": {
-        "nombre_moodle": "Certificado",
-        "finalizado": false
-      }
-    }
-  },
-  {
-    "nombre": "Miguel Ignacio Honores Saavedra",
-    "email": "miguelignacio.honoress@gmail.com",
-    "ultimo_acceso": "23 días 8 horas",
-    "inactivo_critico": true,
-    "avance_porcentaje": 33,
-    "tiene_certificado": false,
-    "detalle_modulos": {
-      "programa": {
-        "nombre_moodle": "Programa del curso",
-        "finalizado": true
-      },
-      "inscripcion": {
-        "nombre_moodle": "Encuesta de Inscripción",
-        "finalizado": true
-      },
-      "curso": {
-        "nombre_moodle": "Descargable Curso Áreas protegidas en Chile",
-        "finalizado": false
-      },
-      "satisfaccion": {
-        "nombre_moodle": "Encuesta de satisfacción",
-        "finalizado": false
-      },
-      "certificado": {
-        "nombre_moodle": "Certificado",
-        "finalizado": false
-      }
-    }
-  },
-  {
-    "nombre": "María José Ibáñez Blamey",
-    "email": "mibanezblamey@gmail.com",
+    "nombre": "Matias Alejandro Valenzuela Muñoz",
+    "email": "mvalenzcuenta@gmail.com",
     "ultimo_acceso": "9 días 19 horas",
     "inactivo_critico": false,
-    "avance_porcentaje": 33,
-    "tiene_certificado": false,
-    "detalle_modulos": {
-      "programa": {
-        "nombre_moodle": "Programa del curso",
-        "finalizado": true
-      },
-      "inscripcion": {
-        "nombre_moodle": "Encuesta de Inscripción",
-        "finalizado": true
-      },
-      "curso": {
-        "nombre_moodle": "Descargable Curso Áreas protegidas en Chile",
-        "finalizado": false
-      },
-      "satisfaccion": {
-        "nombre_moodle": "Encuesta de satisfacción",
-        "finalizado": false
-      },
-      "certificado": {
-        "nombre_moodle": "Certificado",
-        "finalizado": false
-      }
-    }
-  },
-  {
-    "nombre": "Nicole Jara Jofré",
-    "email": "nicolejaraj@gmail.com",
-    "ultimo_acceso": "11 días 12 horas",
-    "inactivo_critico": false,
-    "avance_porcentaje": 50,
-    "tiene_certificado": false,
-    "detalle_modulos": {
-      "programa": {
-        "nombre_moodle": "Programa del curso",
-        "finalizado": true
-      },
-      "inscripcion": {
-        "nombre_moodle": "Encuesta de Inscripción",
-        "finalizado": true
-      },
-      "curso": {
-        "nombre_moodle": "Descargable Curso Áreas protegidas en Chile",
-        "finalizado": false
-      },
-      "satisfaccion": {
-        "nombre_moodle": "Encuesta de satisfacción",
-        "finalizado": false
-      },
-      "certificado": {
-        "nombre_moodle": "Certificado",
-        "finalizado": false
-      }
-    }
-  },
-  {
-    "nombre": "Daniel Jaramillo Monje",
-    "email": "daniel.jaramillo@goremagallanes.cl",
-    "ultimo_acceso": "11 días 23 horas",
-    "inactivo_critico": false,
-    "avance_porcentaje": 83,
-    "tiene_certificado": true,
-    "detalle_modulos": {
-      "programa": {
-        "nombre_moodle": "Programa del curso",
-        "finalizado": true
-      },
-      "inscripcion": {
-        "nombre_moodle": "Encuesta de Inscripción",
-        "finalizado": true
-      },
-      "curso": {
-        "nombre_moodle": "Descargable Curso Áreas protegidas en Chile",
-        "finalizado": false
-      },
-      "satisfaccion": {
-        "nombre_moodle": "Encuesta de satisfacción",
-        "finalizado": true
-      },
-      "certificado": {
-        "nombre_moodle": "Certificado",
-        "finalizado": true
-      }
-    }
-  },
-  {
-    "nombre": "Isidora Lobos Cifuentes",
-    "email": "isidora27b@gmail.com",
-    "ultimo_acceso": "25 días 14 horas",
-    "inactivo_critico": true,
     "avance_porcentaje": 0,
     "tiene_certificado": false,
     "detalle_modulos": {
@@ -730,7 +1540,7 @@
         "finalizado": false
       },
       "curso": {
-        "nombre_moodle": "Descargable Curso Áreas protegidas en Chile",
+        "nombre_moodle": "Curso: Áreas protegidas en Chile: Qué son y cómo se organizan",
         "finalizado": false
       },
       "satisfaccion": {
@@ -744,10 +1554,10 @@
     }
   },
   {
-    "nombre": "Javiera Manriquez",
-    "email": "jmanriquezavello@gmail.com",
-    "ultimo_acceso": "18 días 21 horas",
-    "inactivo_critico": true,
+    "nombre": "María Paz Fuentes Ormeño",
+    "email": "maria.fuentes@conaf.cl",
+    "ultimo_acceso": "9 días 21 horas",
+    "inactivo_critico": false,
     "avance_porcentaje": 0,
     "tiene_certificado": false,
     "detalle_modulos": {
@@ -760,7 +1570,7 @@
         "finalizado": false
       },
       "curso": {
-        "nombre_moodle": "Descargable Curso Áreas protegidas en Chile",
+        "nombre_moodle": "Curso: Áreas protegidas en Chile: Qué son y cómo se organizan",
         "finalizado": false
       },
       "satisfaccion": {
@@ -774,70 +1584,10 @@
     }
   },
   {
-    "nombre": "Eduardo Manriquez Hernandez",
-    "email": "medioambiente@sangregorio.cl",
-    "ultimo_acceso": "1 día 20 horas",
+    "nombre": "Yerko Apablaza",
+    "email": "yerko.apablazat@gmail.com",
+    "ultimo_acceso": "9 días 22 horas",
     "inactivo_critico": false,
-    "avance_porcentaje": 83,
-    "tiene_certificado": true,
-    "detalle_modulos": {
-      "programa": {
-        "nombre_moodle": "Programa del curso",
-        "finalizado": true
-      },
-      "inscripcion": {
-        "nombre_moodle": "Encuesta de Inscripción",
-        "finalizado": true
-      },
-      "curso": {
-        "nombre_moodle": "Descargable Curso Áreas protegidas en Chile",
-        "finalizado": false
-      },
-      "satisfaccion": {
-        "nombre_moodle": "Encuesta de satisfacción",
-        "finalizado": true
-      },
-      "certificado": {
-        "nombre_moodle": "Certificado",
-        "finalizado": true
-      }
-    }
-  },
-  {
-    "nombre": "Stephanie Moraga",
-    "email": "stefany08moraga@gmail.com",
-    "ultimo_acceso": "3 días 14 horas",
-    "inactivo_critico": false,
-    "avance_porcentaje": 83,
-    "tiene_certificado": true,
-    "detalle_modulos": {
-      "programa": {
-        "nombre_moodle": "Programa del curso",
-        "finalizado": true
-      },
-      "inscripcion": {
-        "nombre_moodle": "Encuesta de Inscripción",
-        "finalizado": true
-      },
-      "curso": {
-        "nombre_moodle": "Descargable Curso Áreas protegidas en Chile",
-        "finalizado": false
-      },
-      "satisfaccion": {
-        "nombre_moodle": "Encuesta de satisfacción",
-        "finalizado": true
-      },
-      "certificado": {
-        "nombre_moodle": "Certificado",
-        "finalizado": true
-      }
-    }
-  },
-  {
-    "nombre": "PAULINA MORENO",
-    "email": "paulina12012@gmail.com",
-    "ultimo_acceso": "26 días 14 horas",
-    "inactivo_critico": true,
     "avance_porcentaje": 0,
     "tiene_certificado": false,
     "detalle_modulos": {
@@ -850,7 +1600,7 @@
         "finalizado": false
       },
       "curso": {
-        "nombre_moodle": "Descargable Curso Áreas protegidas en Chile",
+        "nombre_moodle": "Curso: Áreas protegidas en Chile: Qué son y cómo se organizan",
         "finalizado": false
       },
       "satisfaccion": {
@@ -864,10 +1614,10 @@
     }
   },
   {
-    "nombre": "Natalia Muñoz",
-    "email": "natalia.munoz@stantec.com",
-    "ultimo_acceso": "26 días",
-    "inactivo_critico": true,
+    "nombre": "Maria Jesú Kremer Machuca",
+    "email": "maria.kremer@usach.cl",
+    "ultimo_acceso": "9 días 22 horas",
+    "inactivo_critico": false,
     "avance_porcentaje": 0,
     "tiene_certificado": false,
     "detalle_modulos": {
@@ -880,7 +1630,7 @@
         "finalizado": false
       },
       "curso": {
-        "nombre_moodle": "Descargable Curso Áreas protegidas en Chile",
+        "nombre_moodle": "Curso: Áreas protegidas en Chile: Qué son y cómo se organizan",
         "finalizado": false
       },
       "satisfaccion": {
@@ -894,10 +1644,10 @@
     }
   },
   {
-    "nombre": "Sofía Navarro Villablanca",
-    "email": "sofiacarolina.navarro1@gmail.com",
-    "ultimo_acceso": "19 días 15 horas",
-    "inactivo_critico": true,
+    "nombre": "Carolina Becker",
+    "email": "carolina.becker@conaf.cl",
+    "ultimo_acceso": "10 días",
+    "inactivo_critico": false,
     "avance_porcentaje": 0,
     "tiene_certificado": false,
     "detalle_modulos": {
@@ -910,7 +1660,7 @@
         "finalizado": false
       },
       "curso": {
-        "nombre_moodle": "Descargable Curso Áreas protegidas en Chile",
+        "nombre_moodle": "Curso: Áreas protegidas en Chile: Qué son y cómo se organizan",
         "finalizado": false
       },
       "satisfaccion": {
@@ -924,310 +1674,10 @@
     }
   },
   {
-    "nombre": "Carolina Prado Huerta",
-    "email": "carolina.prado.h@mail.pucv.cl",
-    "ultimo_acceso": "20 días 20 horas",
-    "inactivo_critico": true,
-    "avance_porcentaje": 83,
-    "tiene_certificado": true,
-    "detalle_modulos": {
-      "programa": {
-        "nombre_moodle": "Programa del curso",
-        "finalizado": true
-      },
-      "inscripcion": {
-        "nombre_moodle": "Encuesta de Inscripción",
-        "finalizado": true
-      },
-      "curso": {
-        "nombre_moodle": "Descargable Curso Áreas protegidas en Chile",
-        "finalizado": false
-      },
-      "satisfaccion": {
-        "nombre_moodle": "Encuesta de satisfacción",
-        "finalizado": true
-      },
-      "certificado": {
-        "nombre_moodle": "Certificado",
-        "finalizado": true
-      }
-    }
-  },
-  {
-    "nombre": "Thomas Quilodran Quilodran",
-    "email": "thomas.quilodran@gmail.com",
-    "ultimo_acceso": "26 días 10 horas",
-    "inactivo_critico": true,
-    "avance_porcentaje": 83,
-    "tiene_certificado": true,
-    "detalle_modulos": {
-      "programa": {
-        "nombre_moodle": "Programa del curso",
-        "finalizado": true
-      },
-      "inscripcion": {
-        "nombre_moodle": "Encuesta de Inscripción",
-        "finalizado": true
-      },
-      "curso": {
-        "nombre_moodle": "Descargable Curso Áreas protegidas en Chile",
-        "finalizado": false
-      },
-      "satisfaccion": {
-        "nombre_moodle": "Encuesta de satisfacción",
-        "finalizado": true
-      },
-      "certificado": {
-        "nombre_moodle": "Certificado",
-        "finalizado": true
-      }
-    }
-  },
-  {
-    "nombre": "Marcela Quiroz",
-    "email": "marcela.quiroz@rewildingchile.org",
-    "ultimo_acceso": "14 días",
+    "nombre": "Consuelo Hermosilla Calderón",
+    "email": "cheluna@gmail.com",
+    "ultimo_acceso": "10 días 17 horas",
     "inactivo_critico": false,
-    "avance_porcentaje": 83,
-    "tiene_certificado": true,
-    "detalle_modulos": {
-      "programa": {
-        "nombre_moodle": "Programa del curso",
-        "finalizado": true
-      },
-      "inscripcion": {
-        "nombre_moodle": "Encuesta de Inscripción",
-        "finalizado": true
-      },
-      "curso": {
-        "nombre_moodle": "Descargable Curso Áreas protegidas en Chile",
-        "finalizado": false
-      },
-      "satisfaccion": {
-        "nombre_moodle": "Encuesta de satisfacción",
-        "finalizado": true
-      },
-      "certificado": {
-        "nombre_moodle": "Certificado",
-        "finalizado": true
-      }
-    }
-  },
-  {
-    "nombre": "El Sharif Ramires Provoste",
-    "email": "elsharif.pg@gmail.com",
-    "ultimo_acceso": "20 días 12 horas",
-    "inactivo_critico": true,
-    "avance_porcentaje": 83,
-    "tiene_certificado": true,
-    "detalle_modulos": {
-      "programa": {
-        "nombre_moodle": "Programa del curso",
-        "finalizado": true
-      },
-      "inscripcion": {
-        "nombre_moodle": "Encuesta de Inscripción",
-        "finalizado": true
-      },
-      "curso": {
-        "nombre_moodle": "Descargable Curso Áreas protegidas en Chile",
-        "finalizado": false
-      },
-      "satisfaccion": {
-        "nombre_moodle": "Encuesta de satisfacción",
-        "finalizado": true
-      },
-      "certificado": {
-        "nombre_moodle": "Certificado",
-        "finalizado": true
-      }
-    }
-  },
-  {
-    "nombre": "Hector Javier Reyes Ruiz",
-    "email": "hjavier.reyesr@gmail.com",
-    "ultimo_acceso": "24 días 16 horas",
-    "inactivo_critico": true,
-    "avance_porcentaje": 83,
-    "tiene_certificado": true,
-    "detalle_modulos": {
-      "programa": {
-        "nombre_moodle": "Programa del curso",
-        "finalizado": true
-      },
-      "inscripcion": {
-        "nombre_moodle": "Encuesta de Inscripción",
-        "finalizado": true
-      },
-      "curso": {
-        "nombre_moodle": "Descargable Curso Áreas protegidas en Chile",
-        "finalizado": false
-      },
-      "satisfaccion": {
-        "nombre_moodle": "Encuesta de satisfacción",
-        "finalizado": true
-      },
-      "certificado": {
-        "nombre_moodle": "Certificado",
-        "finalizado": true
-      }
-    }
-  },
-  {
-    "nombre": "Montserrat Rocío Richards Jeldes",
-    "email": "montserrat.richards@gmail.com",
-    "ultimo_acceso": "18 días",
-    "inactivo_critico": true,
-    "avance_porcentaje": 83,
-    "tiene_certificado": true,
-    "detalle_modulos": {
-      "programa": {
-        "nombre_moodle": "Programa del curso",
-        "finalizado": true
-      },
-      "inscripcion": {
-        "nombre_moodle": "Encuesta de Inscripción",
-        "finalizado": true
-      },
-      "curso": {
-        "nombre_moodle": "Descargable Curso Áreas protegidas en Chile",
-        "finalizado": false
-      },
-      "satisfaccion": {
-        "nombre_moodle": "Encuesta de satisfacción",
-        "finalizado": true
-      },
-      "certificado": {
-        "nombre_moodle": "Certificado",
-        "finalizado": true
-      }
-    }
-  },
-  {
-    "nombre": "Camila Rodriguez Flores",
-    "email": "lunafuertealegria@gmail.com",
-    "ultimo_acceso": "17 días 11 horas",
-    "inactivo_critico": true,
-    "avance_porcentaje": 83,
-    "tiene_certificado": true,
-    "detalle_modulos": {
-      "programa": {
-        "nombre_moodle": "Programa del curso",
-        "finalizado": true
-      },
-      "inscripcion": {
-        "nombre_moodle": "Encuesta de Inscripción",
-        "finalizado": true
-      },
-      "curso": {
-        "nombre_moodle": "Descargable Curso Áreas protegidas en Chile",
-        "finalizado": false
-      },
-      "satisfaccion": {
-        "nombre_moodle": "Encuesta de satisfacción",
-        "finalizado": true
-      },
-      "certificado": {
-        "nombre_moodle": "Certificado",
-        "finalizado": true
-      }
-    }
-  },
-  {
-    "nombre": "Javiera Rojas",
-    "email": "javirojas95@gmail.com",
-    "ultimo_acceso": "15 días 17 horas",
-    "inactivo_critico": false,
-    "avance_porcentaje": 33,
-    "tiene_certificado": false,
-    "detalle_modulos": {
-      "programa": {
-        "nombre_moodle": "Programa del curso",
-        "finalizado": true
-      },
-      "inscripcion": {
-        "nombre_moodle": "Encuesta de Inscripción",
-        "finalizado": true
-      },
-      "curso": {
-        "nombre_moodle": "Descargable Curso Áreas protegidas en Chile",
-        "finalizado": false
-      },
-      "satisfaccion": {
-        "nombre_moodle": "Encuesta de satisfacción",
-        "finalizado": false
-      },
-      "certificado": {
-        "nombre_moodle": "Certificado",
-        "finalizado": false
-      }
-    }
-  },
-  {
-    "nombre": "Vanessa Rojas",
-    "email": "vanehihi@gmail.com",
-    "ultimo_acceso": "18 días 20 horas",
-    "inactivo_critico": true,
-    "avance_porcentaje": 83,
-    "tiene_certificado": true,
-    "detalle_modulos": {
-      "programa": {
-        "nombre_moodle": "Programa del curso",
-        "finalizado": true
-      },
-      "inscripcion": {
-        "nombre_moodle": "Encuesta de Inscripción",
-        "finalizado": true
-      },
-      "curso": {
-        "nombre_moodle": "Descargable Curso Áreas protegidas en Chile",
-        "finalizado": false
-      },
-      "satisfaccion": {
-        "nombre_moodle": "Encuesta de satisfacción",
-        "finalizado": true
-      },
-      "certificado": {
-        "nombre_moodle": "Certificado",
-        "finalizado": true
-      }
-    }
-  },
-  {
-    "nombre": "Romina Marión Saldivia Olavarría",
-    "email": "rominasaldivia@gmail.com",
-    "ultimo_acceso": "3 días 15 horas",
-    "inactivo_critico": false,
-    "avance_porcentaje": 83,
-    "tiene_certificado": true,
-    "detalle_modulos": {
-      "programa": {
-        "nombre_moodle": "Programa del curso",
-        "finalizado": true
-      },
-      "inscripcion": {
-        "nombre_moodle": "Encuesta de Inscripción",
-        "finalizado": true
-      },
-      "curso": {
-        "nombre_moodle": "Descargable Curso Áreas protegidas en Chile",
-        "finalizado": false
-      },
-      "satisfaccion": {
-        "nombre_moodle": "Encuesta de satisfacción",
-        "finalizado": true
-      },
-      "certificado": {
-        "nombre_moodle": "Certificado",
-        "finalizado": true
-      }
-    }
-  },
-  {
-    "nombre": "Patricia Salvo Lara",
-    "email": "psalvo@mma.gob.cl",
-    "ultimo_acceso": "25 días 20 horas",
-    "inactivo_critico": true,
     "avance_porcentaje": 0,
     "tiene_certificado": false,
     "detalle_modulos": {
@@ -1240,7 +1690,7 @@
         "finalizado": false
       },
       "curso": {
-        "nombre_moodle": "Descargable Curso Áreas protegidas en Chile",
+        "nombre_moodle": "Curso: Áreas protegidas en Chile: Qué son y cómo se organizan",
         "finalizado": false
       },
       "satisfaccion": {
@@ -1254,12 +1704,42 @@
     }
   },
   {
-    "nombre": "Giovanna ánchez Albornoz",
-    "email": "yuniss.777.gs@gmail.com",
-    "ultimo_acceso": "26 días",
-    "inactivo_critico": true,
-    "avance_porcentaje": 83,
-    "tiene_certificado": true,
+    "nombre": "Ángela Durán",
+    "email": "angelaconss@gmail.com",
+    "ultimo_acceso": "10 días 23 horas",
+    "inactivo_critico": false,
+    "avance_porcentaje": 0,
+    "tiene_certificado": false,
+    "detalle_modulos": {
+      "programa": {
+        "nombre_moodle": "Programa del curso",
+        "finalizado": false
+      },
+      "inscripcion": {
+        "nombre_moodle": "Encuesta de Inscripción",
+        "finalizado": false
+      },
+      "curso": {
+        "nombre_moodle": "Curso: Áreas protegidas en Chile: Qué son y cómo se organizan",
+        "finalizado": false
+      },
+      "satisfaccion": {
+        "nombre_moodle": "Encuesta de satisfacción",
+        "finalizado": false
+      },
+      "certificado": {
+        "nombre_moodle": "Certificado",
+        "finalizado": false
+      }
+    }
+  },
+  {
+    "nombre": "Tomas Cristobal Alvarez Fernández",
+    "email": "tomasladdsk8@gmail.com",
+    "ultimo_acceso": "11 días 17 horas",
+    "inactivo_critico": false,
+    "avance_porcentaje": 40,
+    "tiene_certificado": false,
     "detalle_modulos": {
       "programa": {
         "nombre_moodle": "Programa del curso",
@@ -1270,115 +1750,145 @@
         "finalizado": true
       },
       "curso": {
-        "nombre_moodle": "Descargable Curso Áreas protegidas en Chile",
+        "nombre_moodle": "Curso: Áreas protegidas en Chile: Qué son y cómo se organizan",
         "finalizado": false
       },
       "satisfaccion": {
         "nombre_moodle": "Encuesta de satisfacción",
-        "finalizado": true
+        "finalizado": false
       },
       "certificado": {
         "nombre_moodle": "Certificado",
+        "finalizado": false
+      }
+    }
+  },
+  {
+    "nombre": "Catalina Vial Jullian",
+    "email": "catavj@gmail.com",
+    "ultimo_acceso": "12 días 20 horas",
+    "inactivo_critico": false,
+    "avance_porcentaje": 40,
+    "tiene_certificado": false,
+    "detalle_modulos": {
+      "programa": {
+        "nombre_moodle": "Programa del curso",
         "finalizado": true
+      },
+      "inscripcion": {
+        "nombre_moodle": "Encuesta de Inscripción",
+        "finalizado": true
+      },
+      "curso": {
+        "nombre_moodle": "Curso: Áreas protegidas en Chile: Qué son y cómo se organizan",
+        "finalizado": false
+      },
+      "satisfaccion": {
+        "nombre_moodle": "Encuesta de satisfacción",
+        "finalizado": false
+      },
+      "certificado": {
+        "nombre_moodle": "Certificado",
+        "finalizado": false
+      }
+    }
+  },
+  {
+    "nombre": "Constanza Caro Bravo",
+    "email": "antocarob@gmail.com",
+    "ultimo_acceso": "12 días 22 horas",
+    "inactivo_critico": false,
+    "avance_porcentaje": 0,
+    "tiene_certificado": false,
+    "detalle_modulos": {
+      "programa": {
+        "nombre_moodle": "Programa del curso",
+        "finalizado": false
+      },
+      "inscripcion": {
+        "nombre_moodle": "Encuesta de Inscripción",
+        "finalizado": false
+      },
+      "curso": {
+        "nombre_moodle": "Curso: Áreas protegidas en Chile: Qué son y cómo se organizan",
+        "finalizado": false
+      },
+      "satisfaccion": {
+        "nombre_moodle": "Encuesta de satisfacción",
+        "finalizado": false
+      },
+      "certificado": {
+        "nombre_moodle": "Certificado",
+        "finalizado": false
+      }
+    }
+  },
+  {
+    "nombre": "Eliseo Miranda Cerón",
+    "email": "mirandae779@gmail.com",
+    "ultimo_acceso": "12 días 22 horas",
+    "inactivo_critico": false,
+    "avance_porcentaje": 0,
+    "tiene_certificado": false,
+    "detalle_modulos": {
+      "programa": {
+        "nombre_moodle": "Programa del curso",
+        "finalizado": false
+      },
+      "inscripcion": {
+        "nombre_moodle": "Encuesta de Inscripción",
+        "finalizado": false
+      },
+      "curso": {
+        "nombre_moodle": "Curso: Áreas protegidas en Chile: Qué son y cómo se organizan",
+        "finalizado": false
+      },
+      "satisfaccion": {
+        "nombre_moodle": "Encuesta de satisfacción",
+        "finalizado": false
+      },
+      "certificado": {
+        "nombre_moodle": "Certificado",
+        "finalizado": false
+      }
+    }
+  },
+  {
+    "nombre": "Diego Vera Aravena",
+    "email": "dieego.veera@gmail.com",
+    "ultimo_acceso": "13 días 2 horas",
+    "inactivo_critico": false,
+    "avance_porcentaje": 0,
+    "tiene_certificado": false,
+    "detalle_modulos": {
+      "programa": {
+        "nombre_moodle": "Programa del curso",
+        "finalizado": false
+      },
+      "inscripcion": {
+        "nombre_moodle": "Encuesta de Inscripción",
+        "finalizado": false
+      },
+      "curso": {
+        "nombre_moodle": "Curso: Áreas protegidas en Chile: Qué son y cómo se organizan",
+        "finalizado": false
+      },
+      "satisfaccion": {
+        "nombre_moodle": "Encuesta de satisfacción",
+        "finalizado": false
+      },
+      "certificado": {
+        "nombre_moodle": "Certificado",
+        "finalizado": false
       }
     }
   },
   {
     "nombre": "carolina segovia nuñez",
     "email": "caroandre170@gmail.com",
-    "ultimo_acceso": "21 horas 1 minutos",
-    "inactivo_critico": false,
-    "avance_porcentaje": 33,
-    "tiene_certificado": false,
-    "detalle_modulos": {
-      "programa": {
-        "nombre_moodle": "Programa del curso",
-        "finalizado": true
-      },
-      "inscripcion": {
-        "nombre_moodle": "Encuesta de Inscripción",
-        "finalizado": true
-      },
-      "curso": {
-        "nombre_moodle": "Descargable Curso Áreas protegidas en Chile",
-        "finalizado": false
-      },
-      "satisfaccion": {
-        "nombre_moodle": "Encuesta de satisfacción",
-        "finalizado": false
-      },
-      "certificado": {
-        "nombre_moodle": "Certificado",
-        "finalizado": false
-      }
-    }
-  },
-  {
-    "nombre": "Bedinson Sepúlveda Cotal",
-    "email": "bedinsonsepulveda15@gmail.com",
-    "ultimo_acceso": "10 días 15 horas",
-    "inactivo_critico": false,
-    "avance_porcentaje": 83,
-    "tiene_certificado": true,
-    "detalle_modulos": {
-      "programa": {
-        "nombre_moodle": "Programa del curso",
-        "finalizado": true
-      },
-      "inscripcion": {
-        "nombre_moodle": "Encuesta de Inscripción",
-        "finalizado": true
-      },
-      "curso": {
-        "nombre_moodle": "Descargable Curso Áreas protegidas en Chile",
-        "finalizado": false
-      },
-      "satisfaccion": {
-        "nombre_moodle": "Encuesta de satisfacción",
-        "finalizado": true
-      },
-      "certificado": {
-        "nombre_moodle": "Certificado",
-        "finalizado": true
-      }
-    }
-  },
-  {
-    "nombre": "Rodrigo Terreros Hernández",
-    "email": "rodrigoterreros@proton.me",
-    "ultimo_acceso": "17 días 20 horas",
+    "ultimo_acceso": "Nunca",
     "inactivo_critico": true,
-    "avance_porcentaje": 83,
-    "tiene_certificado": true,
-    "detalle_modulos": {
-      "programa": {
-        "nombre_moodle": "Programa del curso",
-        "finalizado": true
-      },
-      "inscripcion": {
-        "nombre_moodle": "Encuesta de Inscripción",
-        "finalizado": true
-      },
-      "curso": {
-        "nombre_moodle": "Descargable Curso Áreas protegidas en Chile",
-        "finalizado": false
-      },
-      "satisfaccion": {
-        "nombre_moodle": "Encuesta de satisfacción",
-        "finalizado": true
-      },
-      "certificado": {
-        "nombre_moodle": "Certificado",
-        "finalizado": true
-      }
-    }
-  },
-  {
-    "nombre": "Romina Toledo Góngora",
-    "email": "romina.toledo.gongora@gmail.com",
-    "ultimo_acceso": "9 días 15 horas",
-    "inactivo_critico": false,
-    "avance_porcentaje": 33,
+    "avance_porcentaje": 40,
     "tiene_certificado": false,
     "detalle_modulos": {
       "programa": {
@@ -1390,7 +1900,7 @@
         "finalizado": true
       },
       "curso": {
-        "nombre_moodle": "Descargable Curso Áreas protegidas en Chile",
+        "nombre_moodle": "Curso: Áreas protegidas en Chile: Qué son y cómo se organizan",
         "finalizado": false
       },
       "satisfaccion": {
@@ -1404,9 +1914,9 @@
     }
   },
   {
-    "nombre": "Kamila Torres",
-    "email": "kamilatm888@gmail.com",
-    "ultimo_acceso": "17 días 2 horas",
+    "nombre": "Max Hermann Siegmund Fournier",
+    "email": "m.siegmund.f@gmail.com",
+    "ultimo_acceso": "Nunca",
     "inactivo_critico": true,
     "avance_porcentaje": 0,
     "tiene_certificado": false,
@@ -1420,187 +1930,7 @@
         "finalizado": false
       },
       "curso": {
-        "nombre_moodle": "Descargable Curso Áreas protegidas en Chile",
-        "finalizado": false
-      },
-      "satisfaccion": {
-        "nombre_moodle": "Encuesta de satisfacción",
-        "finalizado": false
-      },
-      "certificado": {
-        "nombre_moodle": "Certificado",
-        "finalizado": false
-      }
-    }
-  },
-  {
-    "nombre": "Consuelo Valdebenito Herrera",
-    "email": "consuelovh98@gmail.com",
-    "ultimo_acceso": "26 días 2 horas",
-    "inactivo_critico": true,
-    "avance_porcentaje": 0,
-    "tiene_certificado": false,
-    "detalle_modulos": {
-      "programa": {
-        "nombre_moodle": "Programa del curso",
-        "finalizado": false
-      },
-      "inscripcion": {
-        "nombre_moodle": "Encuesta de Inscripción",
-        "finalizado": false
-      },
-      "curso": {
-        "nombre_moodle": "Descargable Curso Áreas protegidas en Chile",
-        "finalizado": false
-      },
-      "satisfaccion": {
-        "nombre_moodle": "Encuesta de satisfacción",
-        "finalizado": false
-      },
-      "certificado": {
-        "nombre_moodle": "Certificado",
-        "finalizado": false
-      }
-    }
-  },
-  {
-    "nombre": "soledad VALDIVIA",
-    "email": "svaldivia.arq@gmail.com",
-    "ultimo_acceso": "18 días 13 horas",
-    "inactivo_critico": true,
-    "avance_porcentaje": 0,
-    "tiene_certificado": false,
-    "detalle_modulos": {
-      "programa": {
-        "nombre_moodle": "Programa del curso",
-        "finalizado": false
-      },
-      "inscripcion": {
-        "nombre_moodle": "Encuesta de Inscripción",
-        "finalizado": false
-      },
-      "curso": {
-        "nombre_moodle": "Descargable Curso Áreas protegidas en Chile",
-        "finalizado": false
-      },
-      "satisfaccion": {
-        "nombre_moodle": "Encuesta de satisfacción",
-        "finalizado": false
-      },
-      "certificado": {
-        "nombre_moodle": "Certificado",
-        "finalizado": false
-      }
-    }
-  },
-  {
-    "nombre": "Diego Valenzuela benavides",
-    "email": "divalenzuelabenavides@gmail.com",
-    "ultimo_acceso": "24 días 15 horas",
-    "inactivo_critico": true,
-    "avance_porcentaje": 0,
-    "tiene_certificado": false,
-    "detalle_modulos": {
-      "programa": {
-        "nombre_moodle": "Programa del curso",
-        "finalizado": false
-      },
-      "inscripcion": {
-        "nombre_moodle": "Encuesta de Inscripción",
-        "finalizado": false
-      },
-      "curso": {
-        "nombre_moodle": "Descargable Curso Áreas protegidas en Chile",
-        "finalizado": false
-      },
-      "satisfaccion": {
-        "nombre_moodle": "Encuesta de satisfacción",
-        "finalizado": false
-      },
-      "certificado": {
-        "nombre_moodle": "Certificado",
-        "finalizado": false
-      }
-    }
-  },
-  {
-    "nombre": "karen vera Quintana",
-    "email": "karen.vera.caj@gmail.com",
-    "ultimo_acceso": "4 días 12 horas",
-    "inactivo_critico": false,
-    "avance_porcentaje": 33,
-    "tiene_certificado": false,
-    "detalle_modulos": {
-      "programa": {
-        "nombre_moodle": "Programa del curso",
-        "finalizado": true
-      },
-      "inscripcion": {
-        "nombre_moodle": "Encuesta de Inscripción",
-        "finalizado": true
-      },
-      "curso": {
-        "nombre_moodle": "Descargable Curso Áreas protegidas en Chile",
-        "finalizado": false
-      },
-      "satisfaccion": {
-        "nombre_moodle": "Encuesta de satisfacción",
-        "finalizado": false
-      },
-      "certificado": {
-        "nombre_moodle": "Certificado",
-        "finalizado": false
-      }
-    }
-  },
-  {
-    "nombre": "Miguel Yaksic Beckdorf",
-    "email": "myaksic@gmail.com",
-    "ultimo_acceso": "16 días 23 horas",
-    "inactivo_critico": true,
-    "avance_porcentaje": 33,
-    "tiene_certificado": false,
-    "detalle_modulos": {
-      "programa": {
-        "nombre_moodle": "Programa del curso",
-        "finalizado": true
-      },
-      "inscripcion": {
-        "nombre_moodle": "Encuesta de Inscripción",
-        "finalizado": true
-      },
-      "curso": {
-        "nombre_moodle": "Descargable Curso Áreas protegidas en Chile",
-        "finalizado": false
-      },
-      "satisfaccion": {
-        "nombre_moodle": "Encuesta de satisfacción",
-        "finalizado": false
-      },
-      "certificado": {
-        "nombre_moodle": "Certificado",
-        "finalizado": false
-      }
-    }
-  },
-  {
-    "nombre": "Monserrat Zamudio",
-    "email": "monserrat.zamudio@ug.uchile.cl",
-    "ultimo_acceso": "23 días 21 horas",
-    "inactivo_critico": true,
-    "avance_porcentaje": 0,
-    "tiene_certificado": false,
-    "detalle_modulos": {
-      "programa": {
-        "nombre_moodle": "Programa del curso",
-        "finalizado": false
-      },
-      "inscripcion": {
-        "nombre_moodle": "Encuesta de Inscripción",
-        "finalizado": false
-      },
-      "curso": {
-        "nombre_moodle": "Descargable Curso Áreas protegidas en Chile",
+        "nombre_moodle": "Curso: Áreas protegidas en Chile: Qué son y cómo se organizan",
         "finalizado": false
       },
       "satisfaccion": {
@@ -1639,11 +1969,6 @@
     "key": "certificado",
     "originalHeader": "Certificado",
     "label": "Certificado Emitido"
-  },
-  {
-    "key": "curso",
-    "originalHeader": "Descargable Curso Áreas protegidas en Chile",
-    "label": "Curso Principal"
   }
 ]; /*DATA_EMBEDDED*/</script>
 
